@@ -3,7 +3,7 @@
 Mechatronics Engineering graduation thesis — **İstanbul Bilgi University** (January 2026).
 
 **Authors:** Melikşah Altuntaş · Yunus Emre Demirel
-**Advisor / Department:** Mechatronics Engineering, Faculty of Engineering and Natural Sciences
+**Department:** Mechatronics Engineering, Faculty of Engineering and Natural Sciences
 
 ## 📄 Thesis Paper
 
